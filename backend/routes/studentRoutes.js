@@ -5,6 +5,7 @@ const { createStudent , getAllStudents , getStudentByRollNumber,updateStudent , 
 const authorizeRoles = require("../middleware/roleMiddleware");
 const {
      createStudentValidation,
+     
      updateStudentValidation
 }=require("../middleware/studentValidation");
 
